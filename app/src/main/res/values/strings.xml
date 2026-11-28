@@ -2974,7 +2974,7 @@ esc 或轻触取消</string>
     <string name="help_topic_appearance_title">外观编辑器</string>
     <string name="help_topic_appearance_summary">外观编辑器为整个启动器设置一个外观。</string>
     <string name="help_topic_appearance_action">按住一个角，轻触“外观”，然后“外观”。</string>
-    <string name="help_topic_appearance_step1">在 Clear、Mist、Tint 和 Solid 之间滑动。最后一个停靠点 Custom 为其设置 Blur、Opacity 和 Grain，请轻触任意。</string>
+    <string name="help_topic_appearance_step1">在清晰、薄雾、着色和纯色之间滑动。最后一个停靠点“自定义”可为所有表面设置模糊、不透明度和颗粒，请轻触任意一项。</string>
     <string name="help_topic_appearance_step2">修改时预览随之更新。</string>
     <string name="help_topic_appearance_back">撤销返回原状；完成则保留。</string>
     <string name="help_topic_appearance_aliases">外观, 外观, clear, mist, tint, solid, custom, glass, blur, colours, colors, editor</string>
