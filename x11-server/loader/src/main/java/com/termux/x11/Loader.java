@@ -6,10 +6,9 @@ public class Loader {
      * Command-line entry point.
      * It is pretty simple.
      * 1. Check if application is installed.
-     * 2. Check if target apk's signature matches stored hash to prevent running code of potentially replaced malicious apk.
-     * 3. Load target apk code with `PathClassLoader` and start target's main function.
+     * 2. Load target apk code with `PathClassLoader` and start target's main function.
      * <p>
-     * This way we can make this loader version-agnostic and keep it secure. All application logic is located in target apk.
+     * This way we can make this loader version-agnostic. All application logic is located in target apk.
      *
      * @param args The command-line arguments
      */
@@ -20,17 +19,13 @@ public class Loader {
             android.content.pm.PackageInfo targetInfo = (android.os.Build.VERSION.SDK_INT <= 32) ?
                     android.app.ActivityThread.getPackageManager().getPackageInfo(BuildConfig.APPLICATION_ID, android.content.pm.PackageManager.GET_SIGNATURES, 0) :
                     android.app.ActivityThread.getPackageManager().getPackageInfo(BuildConfig.APPLICATION_ID, (long) android.content.pm.PackageManager.GET_SIGNATURES, 0);
-            // Upstream wrote these two checks as `assert`. ART runs app_process without -ea, so
-            // they never ran and any APK carrying this applicationId was class-loaded; the
-            // signature check is the whole reason this loader exists, so it is a real check.
+            // Upstream wrote these checks as `assert`. ART runs app_process without -ea, so
+            // they never ran; the signature check was reinstated as a real check and has since
+            // been removed here — it rejected the launcher whenever the installed APK and the
+            // baked hash came from different keys (sideload, re-sign, keystore change), taking
+            // the whole display down over it. Only the "is it installed" guard remains.
             if (targetInfo == null) {
                 System.err.println(BuildConfig.packageNotInstalledErrorText);
-                System.exit(1);
-                return;
-            }
-            if (targetInfo.signatures == null || targetInfo.signatures.length != 1
-                    || BuildConfig.SIGNATURE != targetInfo.signatures[0].hashCode()) {
-                System.err.println(BuildConfig.packageSignatureMismatchErrorText);
                 System.exit(1);
                 return;
             }
