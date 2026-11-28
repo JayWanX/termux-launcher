@@ -5,5 +5,5 @@
 -->
 <resources>
     <!-- The chip that clears any section filter and shows the whole page again. -->
-    <string name="settings_section_chip_all">All</string>
+    <string name="settings_section_chip_all">全部</string>
 </resources>

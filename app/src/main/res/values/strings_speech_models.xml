@@ -3,5 +3,5 @@
      picker. The rest of their strings live in strings.xml. -->
 <resources>
     <string name="speech_model_engine_whisper">Whisper</string>
-    <string name="speech_model_engine_parakeet_ram_warning">This phone has %1$s of RAM: Parakeet may fail to load, or push other apps out of memory.</string>
+    <string name="speech_model_engine_parakeet_ram_warning">此手机有 %1$s 内存：Parakeet 可能加载失败，或把其他应用挤出内存。</string>
 </resources>

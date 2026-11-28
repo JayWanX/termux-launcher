@@ -1,57 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Tasks and Scratchpad: built-in widgets that show a file from the home folder. -->
-    <string name="bw_files_path_label">File</string>
-    <string name="bw_files_notes_files_label">More files to switch between, separated by commas</string>
-    <string name="bw_files_editor_unavailable">The editor couldn\'t open right now</string>
-    <string name="bw_files_save">Save</string>
+    <string name="bw_files_path_label">文件</string>
+    <string name="bw_files_notes_files_label">用逗号分隔的多个可切换文件</string>
+    <string name="bw_files_editor_unavailable">编辑器目前无法打开</string>
+    <string name="bw_files_save">保存</string>
 
     <!-- Tasks -->
-    <string name="bw_files_tasks_today">Today</string>
+    <string name="bw_files_tasks_today">今天</string>
     <plurals name="bw_files_tasks_left_label">
-        <item quantity="one">task left</item>
-        <item quantity="other">tasks left</item>
+        <item quantity="one">个任务剩余</item>
+        <item quantity="other">个任务剩余</item>
     </plurals>
-    <string name="bw_files_tasks_left_short">left</string>
-    <string name="bw_files_tasks_header">%1$d left · %2$d done</string>
-    <string name="bw_files_tasks_empty">No tasks yet</string>
-    <string name="bw_files_tasks_add">Add</string>
-    <string name="bw_files_tasks_add_description">Add a task</string>
-    <string name="bw_files_tasks_new_title">New task</string>
-    <string name="bw_files_tasks_new_hint">What needs doing?</string>
-    <string name="bw_files_task_open">%1$s, not done</string>
-    <string name="bw_files_task_done">%1$s, done</string>
-    <string name="bw_files_task_done_label">done</string>
-    <string name="bw_files_tasks_save_failed">Couldn\'t save the change to your tasks</string>
+    <string name="bw_files_tasks_left_short">剩余</string>
+    <string name="bw_files_tasks_header">剩余 %1$d · 完成 %2$d</string>
+    <string name="bw_files_tasks_empty">暂无任务</string>
+    <string name="bw_files_tasks_add">添加</string>
+    <string name="bw_files_tasks_add_description">添加任务</string>
+    <string name="bw_files_tasks_new_title">新任务</string>
+    <string name="bw_files_tasks_new_hint">需要做什么？</string>
+    <string name="bw_files_task_open">%1$s，未完成</string>
+    <string name="bw_files_task_done">%1$s，已完成</string>
+    <string name="bw_files_task_done_label">已完成</string>
+    <string name="bw_files_tasks_save_failed">无法保存任务更改</string>
     <plurals name="bw_files_tasks_description">
-        <item quantity="one">%d task left</item>
-        <item quantity="other">%d tasks left</item>
+        <item quantity="one">剩余 %d 个任务</item>
+        <item quantity="other">剩余 %d 个任务</item>
     </plurals>
-    <string name="bw_files_tasks_description_done">%1$s, %2$d done</string>
+    <string name="bw_files_tasks_description_done">%1$s，完成 %2$d 个</string>
 
     <!-- Scratchpad -->
-    <string name="bw_files_notes_new">new note</string>
-    <string name="bw_files_notes_note">Note</string>
-    <string name="bw_files_notes_open">Edit %1$s</string>
-    <string name="bw_files_notes_show">Show %1$s</string>
-    <string name="bw_files_notes_empty">Tap to write</string>
+    <string name="bw_files_notes_new">新笔记</string>
+    <string name="bw_files_notes_note">笔记</string>
+    <string name="bw_files_notes_open">编辑 %1$s</string>
+    <string name="bw_files_notes_show">显示 %1$s</string>
+    <string name="bw_files_notes_empty">轻触以书写</string>
     <string name="bw_files_notes_name_age">%1$s · %2$s</string>
-    <string name="bw_files_notes_description">%1$s %2$s, %3$s</string>
-    <string name="bw_files_notes_description_empty">%1$s %2$s, empty</string>
+    <string name="bw_files_notes_description">%1$s %2$s，%3$s</string>
+    <string name="bw_files_notes_description_empty">%1$s %2$s，空</string>
 
     <!-- How long ago a file was edited -->
-    <string name="bw_files_age_now">just now</string>
+    <string name="bw_files_age_now">刚刚</string>
     <string name="bw_files_age_minutes">%dm</string>
     <string name="bw_files_age_hours">%dh</string>
-    <string name="bw_files_edited_now">edited just now</string>
-    <string name="bw_files_edited_ago">edited %1$s ago</string>
-    <string name="bw_files_edited_on">edited %1$s</string>
+    <string name="bw_files_edited_now">刚刚编辑</string>
+    <string name="bw_files_edited_ago">%1$s 前编辑</string>
+    <string name="bw_files_edited_on">编辑于 %1$s</string>
     <plurals name="bw_files_edited_minutes_spoken">
-        <item quantity="one">edited %d minute ago</item>
-        <item quantity="other">edited %d minutes ago</item>
+        <item quantity="one">%d 分钟前编辑</item>
+        <item quantity="other">%d 分钟前编辑</item>
     </plurals>
     <plurals name="bw_files_edited_hours_spoken">
-        <item quantity="one">edited %d hour ago</item>
-        <item quantity="other">edited %d hours ago</item>
+        <item quantity="one">%d 小时前编辑</item>
+        <item quantity="other">%d 小时前编辑</item>
     </plurals>
 </resources>

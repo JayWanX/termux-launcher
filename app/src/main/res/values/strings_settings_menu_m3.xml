@@ -3,145 +3,145 @@
      pages, and App behavior. Short titles; a sentence only where the consequence is not obvious. -->
 <resources>
     <!-- Root groups and the new destination -->
-    <string name="settings_root_personalization_header">Personalization</string>
-    <string name="settings_root_workspace_header">Workspace</string>
-    <string name="settings_root_app_header">App</string>
-    <string name="settings_destination_app_behavior">App behavior</string>
-    <string name="settings_destination_app_behavior_summary">Battery use and vibration</string>
+    <string name="settings_root_personalization_header">个性化</string>
+    <string name="settings_root_workspace_header">工作区</string>
+    <string name="settings_root_app_header">应用</string>
+    <string name="settings_destination_app_behavior">应用行为</string>
+    <string name="settings_destination_app_behavior_summary">电池使用和振动</string>
 
     <!-- App behavior -->
-    <string name="settings_behavior_battery_header">Battery and motion</string>
-    <string name="settings_behavior_idle_title">Reduce idle activity</string>
-    <string name="settings_behavior_idle_summary">Lazy mode. Pause idle animations and update status less often.</string>
-    <string name="settings_behavior_low_memory_title">Low-memory preset</string>
-    <string name="settings_behavior_low_memory_summary">Solid look, opaque terminal, no cursor trail or effects, and less idle activity. Turn off to get your look back.</string>
-    <string name="settings_behavior_vibration_header">Vibration</string>
-    <string name="settings_behavior_vibration_title">Allow vibration</string>
-    <string name="settings_behavior_vibration_summary">Master control. Turn off to silence launcher and keyboard vibration.</string>
-    <string name="settings_behavior_launcher_vibration_title">Launcher vibration</string>
-    <string name="settings_behavior_launcher_vibration_summary">Dock and app-index feedback.</string>
-    <string name="settings_behavior_keyboard_vibration_title">Keyboard vibration</string>
-    <string name="settings_behavior_keyboard_vibration_summary">Key press feedback.</string>
-    <string name="settings_behavior_home_header">Home behavior</string>
+    <string name="settings_behavior_battery_header">电池与动作</string>
+    <string name="settings_behavior_idle_title">减少空闲活动</string>
+    <string name="settings_behavior_idle_summary">省电模式。暂停空闲动画并减少状态更新频率。</string>
+    <string name="settings_behavior_low_memory_title">低内存预设</string>
+    <string name="settings_behavior_low_memory_summary">纯色外观、不透明终端、无光标拖尾或效果，且减少空闲活动。关闭可恢复您的外观。</string>
+    <string name="settings_behavior_vibration_header">振动</string>
+    <string name="settings_behavior_vibration_title">允许振动</string>
+    <string name="settings_behavior_vibration_summary">主控制。关闭后静音启动器和键盘振动。</string>
+    <string name="settings_behavior_launcher_vibration_title">启动器振动</string>
+    <string name="settings_behavior_launcher_vibration_summary">停靠栏和应用索引反馈。</string>
+    <string name="settings_behavior_keyboard_vibration_title">键盘振动</string>
+    <string name="settings_behavior_keyboard_vibration_summary">按键反馈。</string>
+    <string name="settings_behavior_home_header">主页行为</string>
 
     <!-- Keyboard overview and subpages -->
-    <string name="settings_keyboard_built_in_header">Built-in keyboard</string>
-    <string name="settings_keyboard_hardware_header">Hardware keyboard</string>
-    <string name="settings_keyboard_layout_keys_header">Layouts and keys</string>
-    <string name="settings_keyboard_docs_credits_header">Documentation and credits</string>
-    <string name="settings_keyboard_sub_layout_title">Layouts</string>
-    <string name="settings_keyboard_sub_layout_summary">Layouts, extra keys and documentation</string>
-    <string name="settings_keyboard_sub_size_title">Size and position</string>
-    <string name="settings_keyboard_sub_size_summary">Floating and split keyboard, in percent</string>
-    <string name="settings_keyboard_sub_typing_title">Typing and feedback</string>
-    <string name="settings_keyboard_sub_typing_summary">Touch accuracy, sound and key preview</string>
-    <string name="settings_keyboard_sub_voice_title">Voice input</string>
-    <string name="settings_keyboard_sub_voice_summary">Speech and dictation cleanup</string>
-    <string name="settings_keyboard_sub_hardware_title">Hardware keyboard</string>
-    <string name="settings_keyboard_sub_hardware_summary">Visibility and language shortcut</string>
-    <string name="settings_keyboard_vibration_link_title">Vibration</string>
-    <string name="settings_keyboard_vibration_link_summary">App-wide and keyboard vibration</string>
-    <string name="settings_keyboard_tap_correction_reset_confirm_title">Reset learned taps?</string>
-    <string name="settings_keyboard_tap_correction_reset_confirm_message">Deletes learned touch accuracy only. Layouts and other keyboard settings stay.</string>
-    <string name="settings_keyboard_tap_correction_reset_confirm_action">Reset</string>
+    <string name="settings_keyboard_built_in_header">内置键盘</string>
+    <string name="settings_keyboard_hardware_header">硬件键盘</string>
+    <string name="settings_keyboard_layout_keys_header">布局与按键</string>
+    <string name="settings_keyboard_docs_credits_header">文档与致谢</string>
+    <string name="settings_keyboard_sub_layout_title">布局</string>
+    <string name="settings_keyboard_sub_layout_summary">布局、额外按键和文档</string>
+    <string name="settings_keyboard_sub_size_title">大小与位置</string>
+    <string name="settings_keyboard_sub_size_summary">浮起和分割键盘，以百分比计</string>
+    <string name="settings_keyboard_sub_typing_title">打字与反馈</string>
+    <string name="settings_keyboard_sub_typing_summary">触控精度、声音和按键预览</string>
+    <string name="settings_keyboard_sub_voice_title">语音输入</string>
+    <string name="settings_keyboard_sub_voice_summary">语音和听写清理</string>
+    <string name="settings_keyboard_sub_hardware_title">硬件键盘</string>
+    <string name="settings_keyboard_sub_hardware_summary">可见性和语言快捷键</string>
+    <string name="settings_keyboard_vibration_link_title">振动</string>
+    <string name="settings_keyboard_vibration_link_summary">全局和键盘振动</string>
+    <string name="settings_keyboard_tap_correction_reset_confirm_title">重置学习的轻触？</string>
+    <string name="settings_keyboard_tap_correction_reset_confirm_message">仅删除学习到的触控精度。布局和其他键盘设置保留。</string>
+    <string name="settings_keyboard_tap_correction_reset_confirm_action">重置</string>
 
     <!-- Apps overview and subpages -->
-    <string name="settings_apps_home_header">Home app</string>
-    <string name="settings_apps_customize_header">Customize</string>
-    <string name="settings_apps_sub_dock_title">Dock</string>
-    <string name="settings_apps_sub_dock_summary">Pinned apps and usage-ranked page</string>
-    <string name="settings_apps_sub_search_title">App search</string>
-    <string name="settings_apps_sub_search_summary">Terminal search prefix and ranking</string>
-    <string name="settings_apps_sub_lock_title">Double-tap to lock</string>
-    <string name="settings_apps_sub_lock_summary">Shizuku, or optional accessibility access</string>
-    <string name="settings_apps_behavior_link_summary">Recents, power saving and vibration</string>
-    <string name="settings_lock_method_header">Lock method</string>
-    <string name="settings_lock_method_summary">Double-tap the A–Z row. Shizuku keeps the normal screen-off animation. Accessibility is optional and may flicker.</string>
+    <string name="settings_apps_home_header">主页应用</string>
+    <string name="settings_apps_customize_header">自定义</string>
+    <string name="settings_apps_sub_dock_title">停靠栏</string>
+    <string name="settings_apps_sub_dock_summary">置顶应用和使用量排名页面</string>
+    <string name="settings_apps_sub_search_title">应用搜索</string>
+    <string name="settings_apps_sub_search_summary">终端搜索前缀和排名</string>
+    <string name="settings_apps_sub_lock_title">双击锁定</string>
+    <string name="settings_apps_sub_lock_summary">Shizuku，或可选的无障碍访问</string>
+    <string name="settings_apps_behavior_link_summary">最近应用、省电和振动</string>
+    <string name="settings_lock_method_header">锁定方式</string>
+    <string name="settings_lock_method_summary">双击 A–Z 行。Shizuku 保持正常的熄屏动画。无障碍功能是可选的，可能会闪烁。</string>
 
     <!-- Display overview and subpages -->
-    <string name="settings_x11_group_configure">Configure</string>
-    <string name="settings_x11_group_support">Startup and support</string>
-    <string name="settings_x11_group_keyboard">Keyboard</string>
-    <string name="settings_x11_group_clipboard">Clipboard</string>
-    <string name="settings_x11_group_resolution">Resolution</string>
-    <string name="settings_x11_group_rendering">Rendering</string>
-    <string name="settings_x11_group_rendering_fixes">Rendering fixes</string>
-    <string name="settings_x11_group_desktop">Desktop</string>
-    <string name="settings_x11_sub_input_title">Input</string>
-    <string name="settings_x11_sub_input_summary">Touch mode, keyboard and clipboard</string>
-    <string name="settings_x11_sub_resolution_title">Resolution and scaling</string>
-    <string name="settings_x11_sub_resolution_summary">Size in percent, filtering and density in dpi</string>
-    <string name="settings_x11_sub_linux_apps_title">Linux apps</string>
-    <string name="settings_x11_sub_linux_apps_summary">Setup and drawer integration</string>
-    <string name="settings_x11_sub_startup_title">Startup</string>
-    <string name="settings_x11_sub_startup_summary">Auto-start and shell connection</string>
-    <string name="settings_x11_sub_troubleshooting_title">Troubleshooting</string>
-    <string name="settings_x11_sub_troubleshooting_summary">Black screen or wrong colors</string>
+    <string name="settings_x11_group_configure">配置</string>
+    <string name="settings_x11_group_support">启动与支持</string>
+    <string name="settings_x11_group_keyboard">键盘</string>
+    <string name="settings_x11_group_clipboard">剪贴板</string>
+    <string name="settings_x11_group_resolution">分辨率</string>
+    <string name="settings_x11_group_rendering">渲染</string>
+    <string name="settings_x11_group_rendering_fixes">渲染修复</string>
+    <string name="settings_x11_group_desktop">桌面</string>
+    <string name="settings_x11_sub_input_title">输入</string>
+    <string name="settings_x11_sub_input_summary">触摸模式、键盘和剪贴板</string>
+    <string name="settings_x11_sub_resolution_title">分辨率与缩放</string>
+    <string name="settings_x11_sub_resolution_summary">以百分比计的大小、过滤和以 dpi 计的密度</string>
+    <string name="settings_x11_sub_linux_apps_title">Linux 应用</string>
+    <string name="settings_x11_sub_linux_apps_summary">设置与抽屉集成</string>
+    <string name="settings_x11_sub_startup_title">启动</string>
+    <string name="settings_x11_sub_startup_summary">自动启动与 Shell 连接</string>
+    <string name="settings_x11_sub_troubleshooting_title">疑难解答</string>
+    <string name="settings_x11_sub_troubleshooting_summary">黑屏或颜色错误</string>
 
     <!-- Other destinations: group headings -->
-    <string name="settings_terminal_compat_header">Compatibility</string>
-    <string name="settings_status_clock_header">Clock</string>
-    <string name="settings_status_indicators_header">Indicators</string>
-    <string name="settings_status_weather_header">Weather</string>
-    <string name="settings_status_more_header">More</string>
-    <string name="settings_diagnostics_logging_header">Logging</string>
-    <string name="settings_diagnostics_alerts_header">Alerts</string>
-    <string name="settings_diagnostics_checks_header">Checks</string>
-    <string name="settings_about_help_header">Help</string>
-    <string name="settings_about_app_header">App</string>
-    <string name="settings_about_project_header">Project</string>
+    <string name="settings_terminal_compat_header">兼容性</string>
+    <string name="settings_status_clock_header">时钟</string>
+    <string name="settings_status_indicators_header">指示器</string>
+    <string name="settings_status_weather_header">天气</string>
+    <string name="settings_status_more_header">更多</string>
+    <string name="settings_diagnostics_logging_header">日志记录</string>
+    <string name="settings_diagnostics_alerts_header">警报</string>
+    <string name="settings_diagnostics_checks_header">检查</string>
+    <string name="settings_about_help_header">帮助</string>
+    <string name="settings_about_app_header">应用</string>
+    <string name="settings_about_project_header">项目</string>
 
     <!-- Permissions: an optional service is not a warning -->
-    <string name="settings_accessibility_optional_summary">Used only for double-tap to lock the A–Z row. Shizuku does the same without it.</string>
+    <string name="settings_accessibility_optional_summary">仅用于双击 A–Z 行锁定。Shizuku 无需它也能做到。</string>
 
     <!-- Voice input page -->
-    <string name="settings_voice_group_speech">Speech</string>
-    <string name="settings_voice_group_cleanup">Dictation cleanup</string>
-    <string name="settings_voice_group_listening">Listening</string>
-    <string name="settings_voice_details_title">Cleanup details</string>
-    <string name="settings_voice_details_summary">What cleanup does, and shell commands</string>
-    <string name="settings_voice_details_header">Dictation cleanup</string>
-    <string name="settings_voice_details_cleanup_title">When it runs</string>
-    <string name="settings_voice_details_cleanup_summary">When you stop dictating, a local chat model cleans up the whole text in one pass. The panel marks what changed before you insert or copy it. Needs a cleanup model installed.</string>
-    <string name="settings_voice_details_off_title">When it is off</string>
-    <string name="settings_voice_details_off_summary">The text waits exactly as heard.</string>
-    <string name="settings_voice_details_shell_title">Shell commands</string>
-    <string name="settings_voice_details_shell_summary">Shell commands are formatted by fixed rules instead of the model (ls dash la becomes ls -la).</string>
+    <string name="settings_voice_group_speech">语音</string>
+    <string name="settings_voice_group_cleanup">听写清理</string>
+    <string name="settings_voice_group_listening">聆听</string>
+    <string name="settings_voice_details_title">清理详情</string>
+    <string name="settings_voice_details_summary">清理的作用，以及 Shell 命令</string>
+    <string name="settings_voice_details_header">听写清理</string>
+    <string name="settings_voice_details_cleanup_title">何时运行</string>
+    <string name="settings_voice_details_cleanup_summary">当您停止听写时，本地聊天模型会一次性清理整段文本。面板会在您插入或复制之前标记更改内容。需要安装清理模型。</string>
+    <string name="settings_voice_details_off_title">关闭时</string>
+    <string name="settings_voice_details_off_summary">文本完全按听到的原样保留。</string>
+    <string name="settings_voice_details_shell_title">Shell 命令</string>
+    <string name="settings_voice_details_shell_summary">Shell 命令按固定规则格式化，而非由模型处理（ls dash la 会变成 ls -la）。</string>
 
     <!-- On-device AI: runtime status card -->
-    <string name="termux_ai_status_unavailable">Runtime unavailable</string>
-    <string name="termux_ai_status_loading">Loading model</string>
-    <string name="termux_ai_status_generating">Writing a reply</string>
-    <string name="termux_ai_status_stopping">Stopping</string>
-    <string name="termux_ai_status_loaded">Model loaded</string>
-    <string name="termux_ai_status_none">No model loaded</string>
+    <string name="termux_ai_status_unavailable">运行时不可用</string>
+    <string name="termux_ai_status_loading">正在加载模型</string>
+    <string name="termux_ai_status_generating">正在写入回复</string>
+    <string name="termux_ai_status_stopping">正在停止</string>
+    <string name="termux_ai_status_loaded">模型已加载</string>
+    <string name="termux_ai_status_none">未加载模型</string>
 
     <!-- On-device AI: overview -->
-    <string name="termux_ai_runtime_controls_title">Runtime controls</string>
-    <string name="termux_ai_runtime_controls_summary">Stop, unload and inspect logs</string>
-    <string name="termux_ai_developer_title">Developer access</string>
-    <string name="termux_ai_local_api_title">Local API</string>
-    <string name="termux_ai_local_api_summary">Endpoint, token and network access</string>
-    <string name="termux_ai_advanced_summary">Model parameters, overrides and memory</string>
+    <string name="termux_ai_runtime_controls_title">运行时控制</string>
+    <string name="termux_ai_runtime_controls_summary">停止、卸载和查看日志</string>
+    <string name="termux_ai_developer_title">开发者访问</string>
+    <string name="termux_ai_local_api_title">本地 API</string>
+    <string name="termux_ai_local_api_summary">端点、令牌和网络访问</string>
+    <string name="termux_ai_advanced_summary">模型参数、覆盖和内存</string>
 
     <!-- On-device AI: Runtime page -->
-    <string name="termux_ai_runtime_screen_title">Runtime</string>
-    <string name="termux_ai_controls_header">Controls</string>
-    <string name="termux_ai_runtime_row_stop_title">Stop current run</string>
-    <string name="termux_ai_runtime_row_stop_summary">Cancel the reply being written</string>
-    <string name="termux_ai_runtime_row_stop_disabled">No run is active</string>
-    <string name="termux_ai_runtime_row_unload_title">Unload model</string>
-    <string name="termux_ai_runtime_row_unload_summary">Free the memory the model holds</string>
-    <string name="termux_ai_runtime_row_unload_disabled">No model is loaded</string>
-    <string name="termux_ai_runtime_row_logs_title">Runtime logs</string>
-    <string name="termux_ai_runtime_row_logs_summary">Inspect the runtime\'s diagnostic output</string>
+    <string name="termux_ai_runtime_screen_title">运行时</string>
+    <string name="termux_ai_controls_header">控制</string>
+    <string name="termux_ai_runtime_row_stop_title">停止当前运行</string>
+    <string name="termux_ai_runtime_row_stop_summary">取消正在写入的回复</string>
+    <string name="termux_ai_runtime_row_stop_disabled">没有活动的运行</string>
+    <string name="termux_ai_runtime_row_unload_title">卸载模型</string>
+    <string name="termux_ai_runtime_row_unload_summary">释放模型占用的内存</string>
+    <string name="termux_ai_runtime_row_unload_disabled">未加载模型</string>
+    <string name="termux_ai_runtime_row_logs_title">运行时日志</string>
+    <string name="termux_ai_runtime_row_logs_summary">查看运行时的诊断输出</string>
 
     <!-- On-device AI: Local API page -->
-    <string name="termux_ai_endpoint_header">Endpoint</string>
-    <string name="termux_ai_access_header">Access</string>
-    <string name="termux_ai_lan_note">LAN access needs the API token. Requests travel as plain HTTP, and access turns itself off after 12 hours.</string>
+    <string name="termux_ai_endpoint_header">端点</string>
+    <string name="termux_ai_access_header">访问</string>
+    <string name="termux_ai_lan_note">局域网访问需要 API 令牌。请求以明文 HTTP 传输，且访问会在 12 小时后自动关闭。</string>
 
     <!-- On-device AI: Advanced page -->
-    <string name="termux_ai_model_tuning_header">Model tuning</string>
-    <string name="termux_ai_support_header">Support</string>
+    <string name="termux_ai_model_tuning_header">模型调优</string>
+    <string name="termux_ai_support_header">支持</string>
 </resources>

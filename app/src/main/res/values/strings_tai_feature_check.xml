@@ -2,39 +2,39 @@
 <!-- The feature check: the "Your features" section of the benchmark's Home, its run, and the Model
      Centre's one-time offer. -->
 <resources>
-    <string name="tai_check_section_title">Feature benchmarks</string>
-    <string name="tai_check_section_summary">How each feature runs on this phone. Tap one to run it on its own.</string>
-    <string name="tai_check_action">Run all</string>
-    <string name="tai_check_not_checked">Not checked yet</string>
-    <string name="tai_check_older_version">From an older version</string>
-    <string name="tai_check_wrong_answers">Answers looked wrong</string>
-    <string name="tai_check_could_not_run">Couldn\'t run on this phone</string>
-    <string name="tai_check_stopped">Stopped before it finished</string>
-    <string name="tai_check_row_desc">%1$s: %2$s. Tap to run it again.</string>
-    <string name="tai_check_row_run">Run</string>
-    <string name="tai_check_row_run_again">Run again</string>
+    <string name="tai_check_section_title">功能基准测试</string>
+    <string name="tai_check_section_summary">各项功能在此手机上的运行情况。轻触其中一项可单独运行。</string>
+    <string name="tai_check_action">全部运行</string>
+    <string name="tai_check_not_checked">尚未检查</string>
+    <string name="tai_check_older_version">来自旧版本</string>
+    <string name="tai_check_wrong_answers">答案看起来有误</string>
+    <string name="tai_check_could_not_run">无法在此手机上运行</string>
+    <string name="tai_check_stopped">完成前已停止</string>
+    <string name="tai_check_row_desc">%1$s：%2$s。轻触再次运行。</string>
+    <string name="tai_check_row_run">运行</string>
+    <string name="tai_check_row_run_again">再次运行</string>
 
-    <string name="tai_check_name_cleanup">Tidy dictation</string>
-    <string name="tai_check_name_sorting">App categories</string>
-    <string name="tai_check_name_assistant">Assistant</string>
-    <string name="tai_check_name_dawn_chat">Dawn chat</string>
-    <string name="tai_check_name_dawn_search">Dawn search</string>
-    <string name="tai_check_name_read_aloud">Read aloud</string>
+    <string name="tai_check_name_cleanup">整理听写</string>
+    <string name="tai_check_name_sorting">应用分类</string>
+    <string name="tai_check_name_assistant">助手</string>
+    <string name="tai_check_name_dawn_chat">Dawn 聊天</string>
+    <string name="tai_check_name_dawn_search">Dawn 搜索</string>
+    <string name="tai_check_name_read_aloud">朗读</string>
 
-    <string name="tai_check_figure_cleanup">A minute of speech tidied in %1$s s</string>
-    <string name="tai_check_figure_sorting">%1$s s per app</string>
-    <string name="tai_check_figure_chat">Writes %1$s tokens a second</string>
-    <string name="tai_check_figure_search">Reads %1$s notes a second</string>
-    <string name="tai_check_figure_read_aloud">Speaks in %1$s s</string>
+    <string name="tai_check_figure_cleanup">%1$s 秒内整理一分钟语音</string>
+    <string name="tai_check_figure_sorting">每个应用 %1$s 秒</string>
+    <string name="tai_check_figure_chat">每秒写入 %1$s 个 token</string>
+    <string name="tai_check_figure_search">每秒读取 %1$s 条笔记</string>
+    <string name="tai_check_figure_read_aloud">%1$s 秒内朗读</string>
 
     <plurals name="tai_check_sheet_summary">
-        <item quantity="one">Runs %d feature the way you use it.</item>
-        <item quantity="other">Runs %d features the way you use them.</item>
+        <item quantity="one">按您的使用方式运行 %d 项功能。</item>
+        <item quantity="other">按您的使用方式运行 %d 项功能。</item>
     </plurals>
-    <string name="tai_check_run_label">Feature benchmarks</string>
-    <string name="tai_check_phase_feature">real use</string>
-    <string name="tai_check_now">Checking %1$s</string>
+    <string name="tai_check_run_label">功能基准测试</string>
+    <string name="tai_check_phase_feature">实际使用</string>
+    <string name="tai_check_now">正在检查 %1$s</string>
 
-    <string name="tai_fn_check_offer">Check how it runs on this phone</string>
-    <string name="tai_fn_check_offer_dismiss">Not now</string>
+    <string name="tai_fn_check_offer">检查它在此手机上的运行情况</string>
+    <string name="tai_fn_check_offer_dismiss">暂不</string>
 </resources>

@@ -14,127 +14,133 @@
 
 <resources>
 
-    <string name="msg_directory_absolute_path">%1$s Directory Absolute Path: \"%2$s\"</string>
+    <string name="msg_directory_absolute_path">%1$s 目录的绝对路径: \"%2$s\"</string>
 
 
 
     <!-- PackageUtils -->
-    <string name="error_app_not_installed_or_disabled_warning">The %1$s (%2$s) app is not installed or is disabled.</string>
-    <string name="error_get_package_context_failed_title">Failed To Get Package Context</string>
-    <string name="error_get_package_context_failed_message">Failed to get package context for the \"%1$s\" package.
-        This may be because the app package is not installed or it has different APK signature from the current app.</string>
-    <string name="error_get_package_context_failed_help_url_message">Check %1$s for more details.</string>
-    <string name="error_get_component_state_failed">Failed to get %1$s/%2$s component state</string>
-    <string name="error_enable_component_failed">Failed to enable %1$s/%2$s component</string>
-    <string name="error_disable_component_failed">Failed to disable %1$s/%2$s component</string>
+    <string name="error_app_not_installed_or_disabled_warning">应用 %1$s (%2$s) 未安装或已被禁用。</string>
+    <string name="error_get_package_context_failed_title">获取包上下文失败</string>
+    <string name="error_get_package_context_failed_message">获取 \"%1$s\" 包的包上下文失败。这可能是由于应用包未安装，或当前应用的 APK 签名不同。</string>
+    <string name="error_get_package_context_failed_help_url_message">查看 %1$s 了解更多详情。</string>
+    <string name="error_get_component_state_failed">获取 %1$s/%2$s 组件状态失败</string>
+    <string name="error_enable_component_failed">启用 %1$s/%2$s 组件失败</string>
+    <string name="error_disable_component_failed">禁用 %1$s/%2$s 组件失败</string>
 
 
 
     <!-- PermissionUtils -->
-    <string name="message_sudo_please_grant_permissions">Please grant requested permission(s)</string>
-    <string name="error_failed_to_request_permissions">Failed to request permissions with request code %1$d: %2$s</string>
-    <string name="error_attempted_to_check_for_permissions_not_requested">Attempted to check for permissions that have not been requested in app manifest: %1$s</string>
-    <string name="error_attempted_to_ask_for_permissions_not_requested">Attempted to ask for permissions that have not been requested in app manifest: %1$s</string>
-    <string name="error_has_not_requested_legacy_external_storage">The \"%1$s\" package is targeting targetSdkVersion %2$d and is running on android sdk %3$d but has not set `requestLegacyExternalStorage` to  `true` in app manifest</string>
-    <string name="msg_requires_dump_and_package_usage_stats_permissions">Requires `DUMP` and `PACKAGE_USAGE_STATS` permission</string>
-    <string name="error_display_over_other_apps_permission_not_granted">%1$s requires
-        \"Display over other apps\" permission to start activities and services from background on Android >= 10.
-        Grants it from Android Settings -> Apps -> %1$s -> Advanced -> Draw over other apps.
-        The permission name may be different on different devices, like on Xiaomi, its called
-        \"Display pop-up windows while running in the background\", check https://dontkillmyapp.com
-        for device specific issues.</string>
+    <string name="message_sudo_please_grant_permissions">请授予请求的权限</string>
+    <string name="error_failed_to_request_permissions">请求权限失败，请求码 %1$d: %2$s</string>
+    <string name="error_attempted_to_check_for_permissions_not_requested">尝试检查未在应用清单中请求的权限: %1$s</string>
+    <string name="error_attempted_to_ask_for_permissions_not_requested">尝试请求未在应用清单中声明的权限: %1$s</string>
+    <string name="error_has_not_requested_legacy_external_storage">\"%1$s\" 包的目标版本 targetSdkVersion 为 %2$d，在 Android SDK %3$d 上运行，但未在应用清单中将 `requestLegacyExternalStorage` 设置为 `true`。</string>
+    <string name="msg_requires_dump_and_package_usage_stats_permissions">需要 `DUMP` 和 `PACKAGE_USAGE_STATS` 权限</string>
+    <string name="error_display_over_other_apps_permission_not_granted">%1$s 需要 \"显示在其他应用上层\" 权限，才能在 Android >= 10 上从后台启动活动和
+        服务。请在 安卓设置 -> 应用 -> %1$s -> 高级 -> 显示在其他应用上层 中授予。
+        权限名称在不同设备上可能不同，例如小米上称为
+        \"后台运行时显示弹出窗口\"，设备特定问题请查看 https://dontkillmyapp.com。</string>
 
 
 
     <!-- TermuxPluginUtils -->
-    <string name="error_allow_external_apps_ungranted">%1$s requires `allow-external-apps`
-        property to be set to `true` in `%2$s` file.</string>
+    <string name="error_allow_external_apps_ungranted">%1$s 需要在 `%2$s` 文件中将 `allow-external-apps` 属性设置为 `true`。</string>
 
 
 
     <!-- ReportActivity -->
-    <string name="title_report_text">Report Text</string>
-    <string name="msg_report_truncated">**Report Truncated**\n\nReport is too large to view here.
-        Use `Save To File` option from options menu (3-dots on top right) and view it in an external text editor app.\n\n##\n\n</string>
+    <string name="title_report_text">报告文本</string>
+    <string name="msg_report_truncated">**报告已截断**
+
+报告太大，无法在此查看。请使用选项菜单中的"保存到文件"选项（右上角的三点菜单），并在外部文本编辑器中查看。
+
+##
+
+</string>
 
 
 
     <!-- ShareUtils -->
-    <string name="title_share_with">Share With</string>
-    <string name="title_open_url_with">Open URL With</string>
-    <string name="msg_storage_permission_not_granted">The storage permission not granted.</string>
-    <string name="msg_file_saved_successfully">The %1$s file saved successfully at \"%2$s\"</string>
+    <string name="title_share_with">分享至</string>
+    <string name="title_open_url_with">打开链接使用</string>
+    <string name="msg_storage_permission_not_granted">存储权限未授予。</string>
+    <string name="msg_file_saved_successfully">%1$s 文件已成功保存至 \"%2$s\"</string>
 
 
 
     <!-- Shell -->
-    <string name="error_sending_sigkill_to_process">Sending SIGKILL to process on user request or because android is killing the execution service</string>
-    <string name="error_executable_unset">Executable not set \"%1$s\" for shell command</string>
-    <string name="error_execution_cancelled">Execution has been cancelled since execution service is being killed</string>
-    <string name="error_failed_to_execute_termux_session_command">Failed to execute \"%1$s\" &TERMUX_APP_NAME; session command</string>
-    <string name="error_failed_to_execute_app_shell_command">Failed to execute \"%1$s\" app shell command</string>
-    <string name="error_exception_received_while_executing_termux_session_command">Exception received while to executing \"%1$s\" &TERMUX_APP_NAME; session command.\nException: %2$s</string>
-    <string name="error_exception_received_while_executing_app_shell_command">Exception received while to executing \"%1$s\" app shell command.\nException: %2$s</string>
+    <string name="error_sending_sigkill_to_process">向进程发送 SIGKILL，原因是用户请求或 Android 正在终止执行服务</string>
+    <string name="error_executable_unset">shell 命令的可执行文件未设置 \"%1$s\"</string>
+    <string name="error_execution_cancelled">执行已取消，因为执行服务正在被终止</string>
+    <string name="error_failed_to_execute_termux_session_command">执行 \"%1$s\" &TERMUX_APP_NAME; 会话命令失败</string>
+    <string name="error_failed_to_execute_app_shell_command">执行 \"%1$s\" 应用 shell 命令失败</string>
+    <string name="error_exception_received_while_executing_termux_session_command">执行 \"%1$s\" &TERMUX_APP_NAME; 会话命令时收到异常。
+异常: %2$s</string>
+    <string name="error_exception_received_while_executing_app_shell_command">执行 \"%1$s\" 应用 shell 命令时收到异常。
+异常: %2$s</string>
 
 
 
     <!-- TermuxUtils -->
-    <string name="msg_report_issue">If you want to report this issue, then copy its text from the options menu (3-dots on top right) and post
-        an issue on one of the following links.
-        \n\nIf you are posting a crash report, then please provide details on what you were doing that
-        caused the crash and how to reproduce it, if possible.
-        \n\nPost it in the repository the report belongs to. Issues opened with **(partial) screenshots** instead of
-        copied text or a file of this report **will likely be closed**. You may optionally remove any device specific
-        info that you consider private or don\'t want to share or that is not relevant to the issue.
-        \n\nReport issues with this app in its own repository, github.com/PickleHik3/termux-launcher, and not in the
-        upstream Termux repositories: this is an unofficial fork and upstream cannot help with it.</string>
+    <string name="msg_report_issue">如果您想报告此问题，请从选项菜单（右上角三点）复制其文本，并在以下链接之一
+        发布 issue。
 
-    <string name="msg_about_termux_launcher">You are using an unofficial, modified fork of Termux, with community-made implementations and discarded/non-planned features. Be aware that this application is unstable and unsupported by Termux.</string>
+如果您正在提交崩溃报告，请详细说明导致崩溃的操作以及
+        如何重现（如果可能）。
 
-    <string name="msg_termux_app_required_by_app">The &TERMUX_APP_NAME; is required by the %1$s app to run &TERMUX_APP_NAME; commands.</string>
-    <string name="error_termux_app_package_context_not_accessible">The &TERMUX_APP_NAME; app (package context) is not accessible.</string>
-    <string name="error_termux_prefix_dir_path_not_accessible">The &TERMUX_APP_NAME; app $PREFIX directory is not accessible by the %1$s app.
-        This may be because you have not installed or setup &TERMUX_APP_NAME; app or
-        &TERMUX_APP_NAME; app and %1$s app both have different APK signatures because you have managed to install both apps from different sources.
-        It may also be because &TERMUX_APP_NAME; $PREFIX directory \"&TERMUX_PREFIX_DIR_PATH;\" does not exist or does not have read,
-        write and execute permissions.</string>
+请在报告所属仓库中发布。使用 **(部分) 截图** 而非复制
+        报告文本或文件的 issue **很可能被关闭**。您可以视情况移除任何
+        您认为私密或不想分享、或与 issue 无关的
+        设备特定信息。
+
+请在 github.com/PickleHik3/termux-launcher 仓库报告此应用的问题，而不是在
+        上游 Termux 仓库中：这是一个非官方分支，上游无法提供帮助。</string>
+
+    <string name="msg_about_termux_launcher">您正在使用 Termux 的非官方、修改过的分支，包含社区实现的以及被丢弃/未规划的功能。请注意，此应用不稳定且不受 Termux 支持。</string>
+
+    <string name="msg_termux_app_required_by_app">%1$s 应用需要 &TERMUX_APP_NAME; 来运行 &TERMUX_APP_NAME; 命令。</string>
+    <string name="error_termux_app_package_context_not_accessible">&TERMUX_APP_NAME; 应用（包上下文）无法访问。</string>
+    <string name="error_termux_prefix_dir_path_not_accessible">&TERMUX_APP_NAME; 应用 $PREFIX 目录无法被 %1$s 应用访问。
+        这可能是因为您未安装或设置 &TERMUX_APP_NAME; 应用，或者
+        &TERMUX_APP_NAME; 应用和 %1$s 应用的 APK 签名不同，因为您从不同来源安装了这两个应用。
+        也可能是由于 &TERMUX_APP_NAME; $PREFIX 目录 \"&TERMUX_PREFIX_DIR_PATH;\" 不存在，或没有读、写和执行权限。</string>
 
 
 
     <!-- Miscellaneous -->
-    <string name="action_yes">Yes</string>
-    <string name="action_no">No</string>
-    <string name="action_copy">Copy</string>
-    <string name="action_share">Share</string>
-    <string name="action_cancel">Cancel</string>
-    <string name="action_save_to_file">Save To File</string>
+    <string name="action_yes">是</string>
+    <string name="action_no">否</string>
+    <string name="action_copy">复制</string>
+    <string name="action_share">分享</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save_to_file">保存到文件</string>
 
-    <string name="msg_storage_permission_granted_on_request">The storage permission granted by user on request</string>
-    <string name="msg_storage_permission_not_granted_on_request">The storage permission not granted by user on request</string>
+    <string name="msg_storage_permission_granted_on_request">存储权限已根据请求由用户授予</string>
+    <string name="msg_storage_permission_not_granted_on_request">存储权限未根据请求由用户授予</string>
 
 
 
     <!-- Launcher Icons -->
-    <string name="action_enable_launcher_icon">Enable Launcher Icon</string>
-    <string name="action_disable_launcher_icon">Disable Launcher Icon</string>
-    <string name="msg_enabling_launcher_icon">Enabling %1$s app launcher icon</string>
-    <string name="msg_disabling_launcher_icon">Disabling %1$s app launcher icon</string>
-    <string name="setting_launcher_icon_title">Launcher Icon Enabled</string>
-    <string name="setting_launcher_icon_enabled_off">Launcher Icon will be disabled.</string>
-    <string name="setting_launcher_icon_enabled_on">Launcher Icon will be enabled. (Default)</string>
+    <string name="action_enable_launcher_icon">启用启动器图标</string>
+    <string name="action_disable_launcher_icon">禁用启动器图标</string>
+    <string name="msg_enabling_launcher_icon">正在启用 %1$s 应用启动器图标</string>
+    <string name="msg_disabling_launcher_icon">正在禁用 %1$s 应用启动器图标</string>
+    <string name="setting_launcher_icon_title">启动器图标已启用</string>
+    <string name="setting_launcher_icon_enabled_off">启动器图标将被禁用。</string>
+    <string name="setting_launcher_icon_enabled_on">启动器图标将被启用。（默认）</string>
 
 
 
     <!-- Log Level -->
-    <string name="log_level_title">Log Level</string>
-    <string name="log_level_off">Off</string>
-    <string name="log_level_normal">Normal</string>
-    <string name="log_level_debug">Debug</string>
-    <string name="log_level_verbose">Verbose</string>
-    <string name="log_level_unknown">*Unknown*</string>
-    <string name="log_level_value">Logcat log level set to \"%1$s\"</string>
-    <string name="a11y_special_key_latched_on">on, locked</string>
-    <string name="a11y_special_key_off">off</string>
-    <string name="a11y_special_key_on">on</string>
+    <string name="log_level_title">日志级别</string>
+    <string name="log_level_off">关闭</string>
+    <string name="log_level_normal">正常</string>
+    <string name="log_level_debug">调试</string>
+    <string name="log_level_verbose">详细</string>
+    <string name="log_level_unknown">*未知*</string>
+    <string name="log_level_value">logcat 日志级别已设置为 \"%1$s\"</string>
+    <string name="a11y_special_key_latched_on">开启，已锁定</string>
+    <string name="a11y_special_key_off">关闭</string>
+    <string name="a11y_special_key_on">开启</string>
 
 </resources>

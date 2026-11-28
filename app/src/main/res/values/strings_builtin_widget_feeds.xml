@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Built-in Weather widget. -->
-    <string name="bw_feeds_weather_empty">No weather yet</string>
-    <string name="bw_feeds_weather_no_location">Weather needs a location fix</string>
-    <string name="bw_feeds_weather_tap_refresh">Tap to refresh</string>
-    <string name="bw_feeds_weather_place_unknown">Current location</string>
+    <string name="bw_feeds_weather_empty">暂无天气</string>
+    <string name="bw_feeds_weather_no_location">天气需要位置信息</string>
+    <string name="bw_feeds_weather_tap_refresh">轻触刷新</string>
+    <string name="bw_feeds_weather_place_unknown">当前位置</string>
     <!-- Today's high and low, e.g. "36 / 24". -->
     <string name="bw_feeds_weather_range_short">%1$s / %2$s</string>
     <!-- e.g. "36/24", when there is no condition to lead it. -->
@@ -12,26 +12,26 @@
     <!-- e.g. "Clear · 36/24". -->
     <string name="bw_feeds_weather_condition_range">%1$s · %2$s/%3$s</string>
     <!-- e.g. "H 36 L 24". -->
-    <string name="bw_feeds_weather_range_long">H %1$s L %2$s</string>
+    <string name="bw_feeds_weather_range_long">高 %1$s 低 %2$s</string>
     <string name="bw_feeds_weather_wind">%1$d km/h</string>
     <!-- Spoken: "Weather in Kuwait City: 34 degrees", then ", clear", then ", high 36 low 24". -->
-    <string name="bw_feeds_weather_cd_place">Weather in %1$s: %2$s degrees</string>
-    <string name="bw_feeds_weather_cd">Weather: %1$s degrees</string>
-    <string name="bw_feeds_weather_cd_range">high %1$s low %2$s</string>
-    <string name="bw_feeds_weather_cd_empty">Weather: %1$s. Tap to refresh</string>
+    <string name="bw_feeds_weather_cd_place">%1$s 的天气：%2$s 度</string>
+    <string name="bw_feeds_weather_cd">天气：%1$s 度</string>
+    <string name="bw_feeds_weather_cd_range">最高 %1$s 最低 %2$s</string>
+    <string name="bw_feeds_weather_cd_empty">天气：%1$s。轻触刷新</string>
 
     <!-- Built-in Media widget. -->
-    <string name="bw_feeds_media_nothing_playing">Nothing playing</string>
-    <string name="bw_feeds_media_allow_access">Allow notification access</string>
-    <string name="bw_feeds_media_allow_access_hint">Tap to show what\'s playing</string>
-    <string name="bw_feeds_media_play">Play</string>
-    <string name="bw_feeds_media_pause">Pause</string>
-    <string name="bw_feeds_media_previous">Previous</string>
-    <string name="bw_feeds_media_next">Next</string>
-    <string name="bw_feeds_media_cd_playing">Playing %1$s by %2$s</string>
-    <string name="bw_feeds_media_cd_playing_title">Playing %1$s</string>
-    <string name="bw_feeds_media_cd_paused">Paused %1$s by %2$s</string>
-    <string name="bw_feeds_media_cd_paused_title">Paused %1$s</string>
-    <string name="bw_feeds_media_cd_nothing">Media: nothing playing</string>
-    <string name="bw_feeds_media_cd_access">Media: allow notification access to show what\'s playing</string>
+    <string name="bw_feeds_media_nothing_playing">没有在播放</string>
+    <string name="bw_feeds_media_allow_access">允许通知访问</string>
+    <string name="bw_feeds_media_allow_access_hint">轻触以显示正在播放的内容</string>
+    <string name="bw_feeds_media_play">播放</string>
+    <string name="bw_feeds_media_pause">暂停</string>
+    <string name="bw_feeds_media_previous">上一首</string>
+    <string name="bw_feeds_media_next">下一首</string>
+    <string name="bw_feeds_media_cd_playing">正在播放 %1$s - %2$s</string>
+    <string name="bw_feeds_media_cd_playing_title">正在播放 %1$s</string>
+    <string name="bw_feeds_media_cd_paused">已暂停 %1$s - %2$s</string>
+    <string name="bw_feeds_media_cd_paused_title">已暂停 %1$s</string>
+    <string name="bw_feeds_media_cd_nothing">媒体：没有在播放</string>
+    <string name="bw_feeds_media_cd_access">媒体：允许通知访问以显示正在播放的内容</string>
 </resources>

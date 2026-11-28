@@ -292,9 +292,9 @@
         <item>fedora</item>
     </string-array>
     <string-array name="x11_touch_mode_entries">
-        <item>Trackpad</item>
-        <item>Touchscreen (Default, custom behavior)</item>
-        <item>Direct touch</item>
+        <item>触控板</item>
+        <item>触摸屏（默认，自定义行为）</item>
+        <item>直接触摸</item>
     </string-array>
     <string-array name="x11_touch_mode_values">
         <item>1</item>
@@ -310,10 +310,10 @@
         <item>nearest</item>
     </string-array>
     <string-array name="x11_resolution_mode_entries">
-        <item>Same as the screen</item>
-        <item>Scaled (Default)</item>
-        <item>Fixed size</item>
-        <item>Custom size</item>
+        <item>与屏幕相同</item>
+        <item>缩放（默认）</item>
+        <item>固定大小</item>
+        <item>自定义大小</item>
     </string-array>
     <string-array name="x11_resolution_mode_values">
         <item>native</item>
@@ -330,7 +330,7 @@
         <item>distro</item>
     </string-array>
     <string-array name="gui_apps_distro_entries">
-        <item>Debian (recommended)</item>
+        <item>Debian（推荐）</item>
         <item>Ubuntu</item>
         <item>Arch Linux</item>
     </string-array>
@@ -384,11 +384,11 @@
         <item>tertiary</item>
     </string-array>
     <string-array name="settings_terminal_retro_effect_entries">
-        <item>None</item>
+        <item>无</item>
         <item>CRT</item>
-        <item>CRT (green)</item>
-        <item>CRT (amber)</item>
-        <item>TFT grid</item>
+        <item>CRT（绿色）</item>
+        <item>CRT（琥珀色）</item>
+        <item>TFT 网格</item>
     </string-array>
     <string-array name="settings_terminal_retro_effect_values">
         <item>none</item>

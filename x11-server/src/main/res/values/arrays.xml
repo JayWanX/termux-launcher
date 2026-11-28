@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="touchscreenInputModesEntries">
-        <item>Trackpad</item>
-        <item>Simulated touchscreen</item>
-        <item>Direct touch</item>
+        <item>触控板</item>
+        <item>模拟触摸屏</item>
+        <item>直接触摸</item>
     </string-array>
     <string-array name="touchscreenInputModesValues">
         <item>1</item>
@@ -11,13 +11,13 @@
         <item>3</item>
     </string-array>
     <string-array name="screenIdleTimeoutEntries">
-        <item>Never (keep screen on)</item>
-        <item>1 minute</item>
-        <item>5 minutes</item>
-        <item>10 minutes</item>
-        <item>20 minutes</item>
-        <item>1 hour</item>
-        <item>System</item>
+        <item>从不（保持屏幕常亮）</item>
+        <item>1 分钟</item>
+        <item>5 分钟</item>
+        <item>10 分钟</item>
+        <item>20 分钟</item>
+        <item>1 小时</item>
+        <item>系统</item>
     </string-array>
     <string-array name="screenIdleTimeoutValues">
         <item>never</item>
@@ -29,11 +29,11 @@
         <item>system</item>
     </string-array>
     <string-array name="transformCapturedPointerEntries">
-        <item>No</item>
-        <item>Clockwise</item>
-        <item>Counter clockwise</item>
-        <item>Upside down</item>
-        <item>Automatic (for touchpad)</item>
+        <item>否</item>
+        <item>顺时针</item>
+        <item>逆时针</item>
+        <item>上下颠倒</item>
+        <item>自动（用于触控板）</item>
     </string-array>
     <string-array name="transformCapturedPointerValues">
         <item>no</item>

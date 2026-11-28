@@ -2,77 +2,77 @@
 <!-- TAI settings → Remote model: a bring-your-own-key, OpenAI-compatible server. -->
 <resources>
     <!-- The row on the On-device AI page -->
-    <string name="tai_remote_zone_title">Remote model</string>
-    <string name="tai_remote_row_title">Remote model</string>
-    <string name="tai_remote_row_summary_off">Use a model from Google, OpenRouter, Groq, Mistral or your own server</string>
-    <string name="tai_remote_row_summary_on">%1$s on %2$s</string>
+    <string name="tai_remote_zone_title">远程模型</string>
+    <string name="tai_remote_row_title">远程模型</string>
+    <string name="tai_remote_row_summary_off">使用来自 Google、OpenRouter、Groq、Mistral 或您自己服务器的模型</string>
+    <string name="tai_remote_row_summary_on">%2$s 上的 %1$s</string>
 
     <!-- The Remote model screen -->
-    <string name="tai_remote_screen_title">Remote model</string>
-    <string name="tai_remote_server_header">Server</string>
-    <string name="tai_remote_model_header">Model</string>
-    <string name="tai_remote_actions_header">Manage</string>
+    <string name="tai_remote_screen_title">远程模型</string>
+    <string name="tai_remote_server_header">服务器</string>
+    <string name="tai_remote_model_header">模型</string>
+    <string name="tai_remote_actions_header">管理</string>
 
-    <string name="tai_remote_provider_title">Provider</string>
-    <string name="tai_remote_provider_summary_none">Choose a provider</string>
-    <string name="tai_remote_provider_custom">Custom</string>
-    <string name="tai_remote_get_key_title">Get a key</string>
-    <string name="tai_remote_get_key_summary">Create one on %1$s</string>
-    <string name="tai_remote_free_plan_note">The free plan may use what you send to improve its models.</string>
+    <string name="tai_remote_provider_title">服务商</string>
+    <string name="tai_remote_provider_summary_none">选择服务商</string>
+    <string name="tai_remote_provider_custom">自定义</string>
+    <string name="tai_remote_get_key_title">获取密钥</string>
+    <string name="tai_remote_get_key_summary">在 %1$s 上创建</string>
+    <string name="tai_remote_free_plan_note">免费计划可能会使用您发送的内容来改进其模型。</string>
 
-    <string name="tai_remote_base_url_title">Server address</string>
-    <string name="tai_remote_base_url_summary_none">Not set</string>
-    <string name="tai_remote_base_url_summary_unencrypted">%1$s · Unencrypted</string>
+    <string name="tai_remote_base_url_title">服务器地址</string>
+    <string name="tai_remote_base_url_summary_none">未设置</string>
+    <string name="tai_remote_base_url_summary_unencrypted">%1$s · 未加密</string>
     <string name="tai_remote_base_url_hint">https://api.openai.com/v1</string>
     <string name="tai_remote_preset_openai">OpenAI</string>
-    <string name="tai_remote_preset_local">Server on this phone or LAN</string>
-    <string name="tai_remote_url_unencrypted_note">Unencrypted. Allowed only for this phone and your own network.</string>
-    <string name="tai_remote_url_bad_scheme">Use an address that starts with https:// or http://.</string>
-    <string name="tai_remote_url_public_http">Use https for servers on the internet. Plain http works only for this phone and your own network.</string>
-    <string name="tai_remote_url_malformed">Enter an address such as https://api.openai.com/v1.</string>
+    <string name="tai_remote_preset_local">本机或局域网上的服务器</string>
+    <string name="tai_remote_url_unencrypted_note">未加密。仅允许用于本机和您自己的网络。</string>
+    <string name="tai_remote_url_bad_scheme">请使用以 https:// 或 http:// 开头的地址。</string>
+    <string name="tai_remote_url_public_http">互联网服务器请使用 https。明文 http 仅适用于本机和您自己的网络。</string>
+    <string name="tai_remote_url_malformed">请输入类似 https://api.openai.com/v1 的地址。</string>
 
-    <string name="tai_remote_api_key_title">API key</string>
-    <string name="tai_remote_api_key_summary_none">Not set. A server on this phone or your network usually needs none.</string>
-    <string name="tai_remote_api_key_summary_set">Saved</string>
-    <string name="tai_remote_api_key_dialog_message">Paste the key from your provider\'s dashboard. It is stored encrypted on this phone.</string>
-    <string name="tai_remote_api_key_save_failed">Couldn\'t store the key on this phone</string>
-    <string name="tai_remote_api_key_saved">API key saved</string>
-    <string name="tai_remote_consent">Text and, for the wallpaper creator, two small JPEGs of your photo are sent to this address.</string>
+    <string name="tai_remote_api_key_title">API 密钥</string>
+    <string name="tai_remote_api_key_summary_none">未设置。本机或您网络上的服务器通常不需要。</string>
+    <string name="tai_remote_api_key_summary_set">已保存</string>
+    <string name="tai_remote_api_key_dialog_message">从服务商控制台粘贴密钥。它会加密存储在此手机上。</string>
+    <string name="tai_remote_api_key_save_failed">无法在此手机上存储密钥</string>
+    <string name="tai_remote_api_key_saved">API 密钥已保存</string>
+    <string name="tai_remote_consent">文本以及（对于壁纸生成器）您的照片的两张小 JPEG 图会发送到此地址。</string>
 
-    <string name="tai_remote_model_title">Model</string>
-    <string name="tai_remote_model_summary_none">Choose a model</string>
-    <string name="tai_remote_model_needs_server">Set the server address first</string>
-    <string name="tai_remote_model_needs_provider">Choose a provider first</string>
-    <string name="tai_remote_model_loading">Fetching models…</string>
-    <string name="tai_remote_model_search_hint">Search models</string>
-    <string name="tai_remote_model_free_text_title">Model name</string>
-    <string name="tai_remote_model_free_text_message">This server doesn\'t list its models. Enter the name it expects.</string>
+    <string name="tai_remote_model_title">模型</string>
+    <string name="tai_remote_model_summary_none">选择模型</string>
+    <string name="tai_remote_model_needs_server">请先设置服务器地址</string>
+    <string name="tai_remote_model_needs_provider">请先选择服务商</string>
+    <string name="tai_remote_model_loading">正在获取模型…</string>
+    <string name="tai_remote_model_search_hint">搜索模型</string>
+    <string name="tai_remote_model_free_text_title">模型名称</string>
+    <string name="tai_remote_model_free_text_message">此服务器不列出其模型。请输入它期望的名称。</string>
     <string name="tai_remote_model_free_text_hint">gpt-4o-mini</string>
-    <string name="tai_remote_model_type_instead">Type a name</string>
-    <string name="tai_remote_model_list_failed">Couldn\'t fetch models: %1$s</string>
+    <string name="tai_remote_model_type_instead">输入名称</string>
+    <string name="tai_remote_model_list_failed">无法获取模型：%1$s</string>
 
-    <string name="tai_remote_images_title">Understands images</string>
-    <string name="tai_remote_images_yes">Understands images</string>
-    <string name="tai_remote_images_no">Text only</string>
-    <string name="tai_remote_images_checked">%1$s · checked automatically</string>
-    <string name="tai_remote_images_by_you">%1$s · set by you</string>
-    <string name="tai_remote_images_unchecked">%1$s · not checked</string>
-    <string name="tai_remote_images_checking">Checking whether it understands images…</string>
+    <string name="tai_remote_images_title">理解图像</string>
+    <string name="tai_remote_images_yes">理解图像</string>
+    <string name="tai_remote_images_no">仅文本</string>
+    <string name="tai_remote_images_checked">%1$s · 已自动检查</string>
+    <string name="tai_remote_images_by_you">%1$s · 由您设置</string>
+    <string name="tai_remote_images_unchecked">%1$s · 未检查</string>
+    <string name="tai_remote_images_checking">正在检查它是否理解图像…</string>
 
-    <string name="tai_remote_routing_title">When to use it</string>
-    <string name="tai_remote_routing_prefer_remote">Prefer remote</string>
-    <string name="tai_remote_routing_local_first">Only when no local model fits</string>
+    <string name="tai_remote_routing_title">何时使用</string>
+    <string name="tai_remote_routing_prefer_remote">优先远程</string>
+    <string name="tai_remote_routing_local_first">仅当没有本地模型适配时</string>
 
-    <string name="tai_remote_test_title">Test connection</string>
-    <string name="tai_remote_test_summary">Send one short message and time the answer</string>
-    <string name="tai_remote_test_running">Testing…</string>
-    <string name="tai_remote_test_ok">Answered in %1$d ms</string>
-    <string name="tai_remote_test_needs_setup">Set a server address and a model first</string>
+    <string name="tai_remote_test_title">测试连接</string>
+    <string name="tai_remote_test_summary">发送一条短消息并为回答计时</string>
+    <string name="tai_remote_test_running">测试中…</string>
+    <string name="tai_remote_test_ok">%1$d 毫秒内回答</string>
+    <string name="tai_remote_test_needs_setup">请先设置服务器地址和模型</string>
 
-    <string name="tai_remote_remove_title">Remove</string>
-    <string name="tai_remote_remove_summary">Forget the address, key and model</string>
-    <string name="tai_remote_remove_confirm_title">Remove the remote model?</string>
-    <string name="tai_remote_remove_confirm_message">The server address, API key and model are deleted from this phone.</string>
-    <string name="tai_remote_remove_action">Remove</string>
-    <string name="tai_remote_removed">Remote model removed</string>
+    <string name="tai_remote_remove_title">移除</string>
+    <string name="tai_remote_remove_summary">忘记地址、密钥和模型</string>
+    <string name="tai_remote_remove_confirm_title">移除远程模型？</string>
+    <string name="tai_remote_remove_confirm_message">服务器地址、API 密钥和模型将从此手机上删除。</string>
+    <string name="tai_remote_remove_action">移除</string>
+    <string name="tai_remote_removed">远程模型已移除</string>
 </resources>

@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Names a screen reader reads for the corner tab's buttons, which are drawn marks and glyphs. -->
 <resources>
-    <string name="pane_controls_edit_widgets">Edit widgets</string>
-    <string name="pane_controls_add_page">Add page</string>
-    <string name="pane_controls_keep_changes">Keep changes</string>
-    <string name="pane_controls_discard_changes">Discard changes</string>
-    <string name="pane_controls_wallpaper_style">Appearance</string>
-    <string name="pane_controls_enter_minimal_mode">Enter minimal mode</string>
-    <string name="pane_controls_leave_minimal_mode">Leave minimal mode</string>
-    <string name="pane_controls_turn_on_auto_tiling">Turn on automatic tiling</string>
-    <string name="pane_controls_turn_off_auto_tiling">Turn off automatic tiling</string>
-    <string name="pane_controls_auto_tiling_on_title">Automatic tiling on</string>
-    <string name="pane_controls_auto_tiling_on_sub">New panes arrange themselves</string>
-    <string name="pane_controls_auto_tiling_off_title">Automatic tiling off</string>
-    <string name="pane_controls_auto_tiling_off_sub">Split and size panes yourself</string>
-    <string name="pane_controls_open_settings">Open settings</string>
-    <string name="pane_controls_restore_pane">Restore pane</string>
-    <string name="pane_controls_turn_display_on">Turn display on</string>
-    <string name="pane_controls_turn_display_off">Turn display off</string>
-    <string name="pane_controls_help">Help</string>
+    <string name="pane_controls_edit_widgets">编辑小部件</string>
+    <string name="pane_controls_add_page">添加页面</string>
+    <string name="pane_controls_keep_changes">保留更改</string>
+    <string name="pane_controls_discard_changes">放弃更改</string>
+    <string name="pane_controls_wallpaper_style">外观</string>
+    <string name="pane_controls_enter_minimal_mode">进入极简模式</string>
+    <string name="pane_controls_leave_minimal_mode">退出极简模式</string>
+    <string name="pane_controls_turn_on_auto_tiling">开启自动平铺</string>
+    <string name="pane_controls_turn_off_auto_tiling">关闭自动平铺</string>
+    <string name="pane_controls_auto_tiling_on_title">自动平铺已开启</string>
+    <string name="pane_controls_auto_tiling_on_sub">新窗格会自动排列</string>
+    <string name="pane_controls_auto_tiling_off_title">自动平铺已关闭</string>
+    <string name="pane_controls_auto_tiling_off_sub">自行分割和调整窗格</string>
+    <string name="pane_controls_open_settings">打开设置</string>
+    <string name="pane_controls_restore_pane">恢复窗格</string>
+    <string name="pane_controls_turn_display_on">打开显示</string>
+    <string name="pane_controls_turn_display_off">关闭显示</string>
+    <string name="pane_controls_help">帮助</string>
 </resources>

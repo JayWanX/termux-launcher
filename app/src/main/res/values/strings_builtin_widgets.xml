@@ -2,26 +2,26 @@
 <resources>
     <!-- The launcher's own widgets, as the picker lists them. -->
     <string name="builtin_widget_group">Termux Launcher</string>
-    <string name="builtin_widget_clock_analog">Analog clock</string>
-    <string name="builtin_widget_clock_digital">Digital clock</string>
-    <string name="builtin_widget_agenda">Agenda</string>
-    <string name="builtin_widget_weather">Weather</string>
-    <string name="builtin_widget_battery">Battery</string>
-    <string name="builtin_widget_system">System</string>
-    <string name="builtin_widget_media">Media</string>
-    <string name="builtin_widget_notifications">Notifications</string>
-    <string name="builtin_widget_tasks">Tasks</string>
-    <string name="builtin_widget_notes">Scratchpad</string>
-    <string name="builtin_widget_calendar">Calendar</string>
+    <string name="builtin_widget_clock_analog">模拟时钟</string>
+    <string name="builtin_widget_clock_digital">数字时钟</string>
+    <string name="builtin_widget_agenda">日程</string>
+    <string name="builtin_widget_weather">天气</string>
+    <string name="builtin_widget_battery">电池</string>
+    <string name="builtin_widget_system">系统</string>
+    <string name="builtin_widget_media">媒体</string>
+    <string name="builtin_widget_notifications">通知</string>
+    <string name="builtin_widget_tasks">任务</string>
+    <string name="builtin_widget_notes">便签</string>
+    <string name="builtin_widget_calendar">日历</string>
 
-    <string name="builtin_widget_settings_save">Save</string>
-    <string name="builtin_widget_settings_title">%1$s settings</string>
+    <string name="builtin_widget_settings_save">保存</string>
+    <string name="builtin_widget_settings_title">%1$s 设置</string>
 
     <!-- Settings: the look shared by every built-in widget. -->
-    <string name="settings_builtin_widget_style_title">Built-in widget style</string>
-    <string name="settings_builtin_widget_style_summary">How the launcher\'s own widgets are drawn.</string>
-    <string name="settings_builtin_widget_style_tonal">Tonal — soft cards with rounded corners</string>
-    <string name="settings_builtin_widget_style_pane">Pane — squared cards with a hairline rim, like a terminal pane</string>
+    <string name="settings_builtin_widget_style_title">内置小部件样式</string>
+    <string name="settings_builtin_widget_style_summary">启动器自身小部件的绘制方式。</string>
+    <string name="settings_builtin_widget_style_tonal">色调 — 圆角柔和卡片</string>
+    <string name="settings_builtin_widget_style_pane">窗格 — 带细边的方形卡片，类似终端窗格</string>
     <string-array name="settings_builtin_widget_style_entries">
         <item>@string/settings_builtin_widget_style_tonal</item>
         <item>@string/settings_builtin_widget_style_pane</item>

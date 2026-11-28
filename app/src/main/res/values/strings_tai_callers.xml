@@ -6,13 +6,13 @@
 -->
 <resources>
     <!-- Under a function whose model file is a quarter of the RAM or more (Android may close cached apps). -->
-    <string name="tai_warn_background_apps">May close apps running in the background</string>
+    <string name="tai_warn_background_apps">可能关闭后台运行的应用</string>
     <!-- App-category dialog, on-device row when the pick is the remote provider's model. %1$s: the model id. -->
-    <string name="tai_callers_category_remote_summary">%1$s · sent to your remote server</string>
+    <string name="tai_callers_category_remote_summary">%1$s · 发送到您的远程服务器</string>
     <!-- App-category dialog: the row that opens the model picker sheet. -->
-    <string name="tai_callers_category_model_row">Model</string>
+    <string name="tai_callers_category_model_row">模型</string>
     <!-- Keyboard, Cleanup model row summary when the pick is "off". -->
-    <string name="tai_callers_cleanup_raw_text">Raw text</string>
+    <string name="tai_callers_cleanup_raw_text">原始文本</string>
     <!-- Speech model screen: the row that opens the model picker sheet. -->
-    <string name="tai_callers_speech_pick_title">Speech model</string>
+    <string name="tai_callers_speech_pick_title">语音模型</string>
 </resources>
